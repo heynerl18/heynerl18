@@ -9,7 +9,7 @@
 # Hola 👋 soy Heyner
 
 <a href="https://github.com/heynerl18">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Desarrollador+Full+Stack;Laravel+%C2%B7+Vue.js+%C2%B7+Flutter;Desde+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7" alt="Desarrollador Full Stack · Laravel · Vue.js · Flutter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Desarrollador+Full+Stack;Java+%C2%B7+Spring+Boot+%C2%B7+Vue.js;MySQL+%C2%B7+APIs+REST;Desde+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7" alt="Desarrollador Full Stack · Java · Spring Boot · Vue.js · MySQL" />
 </a>
 
 <br/>
@@ -22,16 +22,18 @@
 
 ## Sobre mí 😃
 
-```js
-const heyner = {
-  rol:        "Desarrollador Full Stack",
-  ubicacion:  "Costa Rica 🇨🇷",
-  backend:    ["PHP", "Laravel", "Node.js", "SQL"],
-  frontend:   ["Vue.js", "Pinia", "Tailwind CSS"],
-  movil:      ["Flutter", "Dart"],
-  aprendiendo: ["Terraform", "Infraestructura como código"],
-  busco:      "Aportar en equipos que construyen productos reales",
-};
+```java
+public class Heyner {
+    String rol         = "Desarrollador Full Stack";
+    String ubicacion   = "Costa Rica 🇨🇷";
+
+    // Lo que uso hoy en el trabajo
+    List<String> stackActual = List.of("Java", "Spring Boot", "MySQL", "Vue.js");
+
+    // Experiencia previa
+    List<String> tambien     = List.of("PHP / Laravel", "Node.js", "Flutter");
+    List<String> aprendiendo = List.of("Terraform", "Infraestructura como código");
+}
 ```
 
 Me gusta construir aplicaciones de punta a punta: desde la base de datos y la API hasta la interfaz. Me adapto rápido a nuevas tecnologías y disfruto trabajar en equipo.
@@ -39,14 +41,14 @@ Me gusta construir aplicaciones de punta a punta: desde la base de datos y la AP
 ## Tecnologías 🛠️
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,tailwind,dart,flutter,nodejs,mysql,docker,git&perline=12&theme=dark" alt="Stack principal"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,vue,js,ts,tailwind,php,laravel,flutter,docker,git&perline=12&theme=dark" alt="Stack principal"/>
 </p>
 
 <details>
 <summary><b>También he trabajado con…</b></summary>
 <br/>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,react,express,firebase,sqlite,terraform,linux,postman,figma&perline=11&theme=dark" alt="Otras tecnologías"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,react,dart,firebase,sqlite,terraform,linux,postman,figma&perline=12&theme=dark" alt="Otras tecnologías"/>
 </p>
 </details>
 
