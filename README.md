@@ -20,23 +20,14 @@
 
 </div>
 
-## Sobre mí 😃
+## Sobre mí
 
-```java
-public class Heyner {
-    String rol         = "Desarrollador Full Stack";
-    String ubicacion   = "Costa Rica 🇨🇷";
+Desarrollador Full Stack en Costa Rica. Actualmente construyo aplicaciones web con **Java + Spring Boot** en el backend, **MySQL** como base de datos y **Vue.js** en el frontend.
 
-    // Lo que uso hoy en el trabajo
-    List<String> stackActual = List.of("Java", "Spring Boot", "MySQL", "Vue.js");
-
-    // Experiencia previa
-    List<String> tambien     = List.of("PHP / Laravel", "Node.js", "Flutter");
-    List<String> aprendiendo = List.of("Terraform", "Infraestructura como código");
-}
-```
-
-Me gusta construir aplicaciones de punta a punta: desde la base de datos y la API hasta la interfaz. Me adapto rápido a nuevas tecnologías y disfruto trabajar en equipo.
+- 🔧 Diseño APIs REST, modelado de datos y lógica de negocio en Spring Boot.
+- 🖥️ Desarrollo interfaces en Vue 3 con Pinia y Tailwind CSS.
+- 📚 Experiencia previa con PHP/Laravel, Node.js y Flutter.
+- 🌱 Aprendiendo Terraform e infraestructura como código.
 
 ## Tecnologías 🛠️
 
