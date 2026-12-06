@@ -1,116 +1,69 @@
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heynerl18/heynerl18/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heynerl18/heynerl18/output/snake-light.svg" />
+  <img alt="Snake comiéndose mis contribuciones" src="https://raw.githubusercontent.com/heynerl18/heynerl18/output/snake-light.svg" />
+</picture>
 
-<div align = "center">
-<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+# Hola 👋 soy Heyner
+
+<a href="https://github.com/heynerl18">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=520&lines=Desarrollador+Full+Stack;Laravel+%C2%B7+Vue.js+%C2%B7+Flutter;Desde+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7" alt="Desarrollador Full Stack · Laravel · Vue.js · Flutter" />
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/heyner-leiva-diaz/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:heynerleiva96@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<img src="https://komarev.com/ghpvc/?username=heynerl18&label=Visitas&color=7c5cff&style=for-the-badge" alt="Visitas al perfil"/>
+
 </div>
-<h1 align="center">Hola 👋 soy Heyner ✨ </h1> 
 
-<p align="left">
-	
+## Sobre mí 😃
 
-<a href="https://www.linkedin.com/in/heyner-leiva-diaz/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="unsimpledev"/></a>
-<a href = "mailto:heynerleiva96@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="@heyner"  /></a>
-  </p>
-<br>
-<h2>Sobre mí 😃</h2>
-<p align="left">
-  👨🏻‍💻 Desarrollador web
-<p>
- 💻  Estoy aquí para conectar y aportar valor con mis habilidades en desarrollo web y bases de datos. Tengo experiencia en PHP, Laravel, JavaScript (Vue.js), SQL y estoy siempre dispuesto a aprender y adaptarme a nuevas tecnologías según lo requiera el proyecto. Mi objetivo es contribuir de manera efectiva en la resolución de desafíos técnicos y el desarrollo de soluciones eficientes. Me siento cómodo colaborando en equipo y me adapto rápidamente para aportar en cada proyecto.
+```js
+const heyner = {
+  rol:        "Desarrollador Full Stack",
+  ubicacion:  "Costa Rica 🇨🇷",
+  backend:    ["PHP", "Laravel", "Node.js", "SQL"],
+  frontend:   ["Vue.js", "Pinia", "Tailwind CSS"],
+  movil:      ["Flutter", "Dart"],
+  aprendiendo: ["Terraform", "Infraestructura como código"],
+  busco:      "Aportar en equipos que construyen productos reales",
+};
+```
+
+Me gusta construir aplicaciones de punta a punta: desde la base de datos y la API hasta la interfaz. Me adapto rápido a nuevas tecnologías y disfruto trabajar en equipo.
+
+## Tecnologías 🛠️
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,vue,tailwind,dart,flutter,nodejs,mysql,docker,git&perline=12&theme=dark" alt="Stack principal"/>
 </p>
 
-     
-<p>
-    💻 Roles en el ámbito: Desarrollador de Software, Full Stack Developer, Desarrollador Backend, Desarrollador Frontend.
+<details>
+<summary><b>También he trabajado con…</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,react,express,firebase,sqlite,terraform,linux,postman,figma&perline=11&theme=dark" alt="Otras tecnologías"/>
 </p>
+</details>
 
+## Proyectos destacados 🚀
 
-📫 Contacto: **heynerleiva96@gmail.com**
-<!--Intro end-->
-  </p>
-  <br>
-  
-<h2 >Tecnologías conocidas👨🏻‍💻</h2>
-<!--tech stack icons-->
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,php,laravel,java,dotnet,css,bootstrap,tailwind,materialui,html,babel,js,ts,jquery,vuejs,pinia,react,redux,nodejs,dart,flutter,express,mysql,sqlite,firebase,androidstudio,npm,git,github,docker,postman,phpstorm,eclipse,sublime,vscode,visualstudio,stackoverflow,bitbucket,notion,figma,powershell,linux,&perline=12" />
-  </a>
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| 🎣 [**Heyner Lures**](https://github.com/heynerl18/Fishing-Shop) | E-commerce de señuelos de pesca: catálogo con filtros, búsqueda en tiempo real, carrito y checkout simulado. | Vue 3 · Pinia · Tailwind |
+| 📝 [**Tala Blog**](https://github.com/heynerl18/blog) | Plataforma de blog con autenticación, roles y permisos, categorías y etiquetas. | Laravel · Livewire · Alpine.js |
+| 📱 [**to_kok**](https://github.com/heynerl18/to_kok) | App móvil de videos verticales al estilo de los reels. | Flutter · Dart |
+| ⚡ [**Pokegame**](https://github.com/heynerl18/Pokegame) · [demo](https://mypokegame.netlify.app/) | Juego de adivinar Pokémon de la primera generación. | Vue 3 · Tailwind |
+| 🧵 [**Concurrent Phone Transformer**](https://github.com/heynerl18/concurrent-phone-transformer) | Productor-consumidor con una cola acotada propia (`synchronized`, `wait`/`notifyAll`). | Java |
+| ✂️ [**Barber API**](https://github.com/heynerl18/barber-api) | API REST para la gestión de una barbería. | Laravel |
+
+## Estadísticas 📊
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=heynerl18&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c5cff&text_color=c9d1d9" alt="Estadísticas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heynerl18&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Lenguajes más usados"/>
 </p>
-<br>
-
-<div id="proyectos">
-<h2>Algunos proyectos👨🏻‍💻</h2>
-
-<table align="left" >
-<tr border="none">
-  <td width="25%" align="center">
-    <p align="center">
-       <a href="https://herouniverse-spa.netlify.app" target="_blank" title="Go to Website">
-        <img align="center" width=100% src="https://github.com/heynerl18/heroes-spa/blob/main/Heroes-Image.png"   alt="heroes-image" />
-       </a>
-     </p>
-    <p align="center">
-      <a href="https://github.com/heynerl18/heroes-spa">
-	<img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="@heynerld" />
-      </a>
-    </p>       
-</td>
-<td width="25%" align="center">
-    <p align="center">
-     <a href="https://eventschedulerapp.netlify.app/" target="_blank" title="Go to Website">
-        <img align="center" width=100% src="https://github.com/heynerl18/CalendarApp/blob/main/EventSchedulerApp.png"   alt="app-image" /></a>
-      </p>
-    <p align="center">
-      <a href="https://github.com/heynerl18/CalendarApp.git" target="_blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="@heynerld" /></a>
-    </p>       
-</td> 
-  
-<!--<td width="25%" align="center">
-    <p align="center">
-     <a href="https://www.manejopresupuesto.somee.com" target="_blank" title="Go to Website">
-        <img align="center" width=100% src="https://github.com/heynerl18/ManejoPresupuesto/blob/master/Manejo-Presupuesto.png"   alt="app-image" /></a>
-      </p>
-    <p align="center">
-      <a href="https://github.com/heynerl18/ManejoPresupuesto.git" target="_blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="@heynerld" /></a>
-    </p>       
-</td>-->
-
-<td width="25%" align="center">
-    <p align="center">
-     <a href="https://life-journal.netlify.app" title="Go to Website">
-        <img align="center" width=100% src="https://github.com/heynerl18/JournalApp/blob/main/Aplicacion-de-diarios.png" alt="app-image" /></a>
-      </p>
-    <p align="center">
-      <a href="https://github.com/heynerl18/JournalApp.git" target="_blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="@unsimpledev" /></a>
-    </p>       
-</td>
-  
-</tr>
-</table>
-</div> 
-
-<br><br>
-
-
-
-
-
-	
-
-
-
-<!--
-**heynerl18/heynerl18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
